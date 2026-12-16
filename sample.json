@@ -1,0 +1,12 @@
+{
+  "before": {
+    "node01": {"mtu": 9000, "rx_errors": 4},
+    "node02": {"mtu": 9000, "rx_errors": 0},
+    "node03": {"mtu": 9000, "rx_errors": 12}
+  },
+  "after": {
+    "node01": {"mtu": 9000, "rx_errors": 4},
+    "node02": {"mtu": 1500, "rx_errors": 6},
+    "node03": {"mtu": 9000, "rx_errors": 0}
+  }
+}
